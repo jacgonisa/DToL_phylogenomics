@@ -34,6 +34,12 @@ identity (concentrated in the histone-fold, mapped onto the α-helices).
   per-phylum (`run_groupsim_phylum_325sp.py`), holocentric vs monocentric, vertebrate,
   and within-clade (`plot_groupsim_within_clade.py`).
 
+## Terminal branch lengths (CENP-A/CENH3 vs H3)
+`scripts/terminal_branch_lengths_cenpa_vs_h3.R` — terminal branch length of every sequence
+in the ML gene tree, per-species medians and a paired Wilcoxon signed-rank test
+(262 species with both; V = 33,392, P = 1.19e-40; CENP-A/CENH3 longer in 249, H3 in 12).
+Tables: `data/terminal_branch/`.
+
 ## Split entropy
 `scripts/split_entropy_325sp.py` — positional Shannon entropy computed **separately**
 for CENP-A/CENH3 vs H3 (the split-entropy view; complements the GroupSim scores and

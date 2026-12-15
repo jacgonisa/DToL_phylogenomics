@@ -48,7 +48,7 @@ NCBI synonym aliases handled in the `ALIAS` map (e.g. Potentilla anserina →
 Argentina anserina).
 
 ## 2. Calibration constraints
-`over_calib.tsv` — 64 nodes (`label, tip_a, tip_b, age_min, age_max`).
+`over_calib.tsv` — 62 constraints (`label, tip_a, tip_b, age_min, age_max`).
 **Uniform rule:** constraint = TimeTree **CI range** where a real range exists
 (ci_low>0 & ci_high>ci_low), else **median ± 20%**; 2 nodes are
 literature-derived (no TimeTree): `Limnephilidae` (2026 Limnephilidae
@@ -58,10 +58,14 @@ current file already encodes the rule. Backups: `over_calib.tsv.bak_*`.
 
 ## 3. Date the tree (chronos, penalised likelihood)
 ```
-Rscript calibrate_chronos_correlated_325sp.R over_calib.tsv outputs/full_325sp_chronos_over_correlated.nwk
+Rscript calibrate_chronos_correlated_325sp.R over_calib.tsv outputs/full_325sp_chronos_over_correlated_l01.nwk correlated 0.1
 ```
-chronos `lambda=1, model="correlated"`, high eval budget, **restarts until a
-run converges** (breaks on first `converged=TRUE`; reports PHIIC). Node ages
+chronos `lambda=0.1, model="correlated"` (the paper tree; the script default is now 0.1),
+high eval budget, **restarts until a run converges** (breaks on first `converged=TRUE`;
+reports PHIIC). chronos starts from random values and no seed was set, so a re-run reaches
+the same penalised likelihood but not identical node ages (median difference per node about
+8%). The tree used in the paper is `data/full_325sp_calibrated_correlatedlambda01.nwk`
+(root 1,474.6 My); use that file, not a re-run, to reproduce downstream analyses. Node ages
 resolved by `getMRCA(tip_a, tip_b)`; root pinned specially. `.fa` suffixes
 stripped from output tips.
 
@@ -77,11 +81,11 @@ Rscript gen_parrett_all_325sp.R
 Node-averaged MRCA age (our tree vs TimeTree, 210 shared species) for all four
 dating options → `outputs/calibration_qc/parrett_{method}.tsv`.
 
-## 5. Supplementary calibration table (all 64 nodes)
+## 5. Supplementary calibration table (62 constraints)
 ```
 Rscript make_calibration_table_64_325sp.R
 ```
-→ `outputs/calibration_table_325sp_supp_64.tsv` + `figures/…supp_64.{pdf,png}`
+→ `data/calibration_table_325sp_supp_62.tsv` (the `_64` file is the earlier version)
 (Clade, Node, Taxa, constraint bounds, calibrated age, TimeTree median/adjusted/range, Source).
 
 ## 6. Benchmark validation figure
@@ -113,3 +117,32 @@ Separate pipeline: `2026_trees/annotation_centromeres/ASR_March2026_327species/`
 Input trees `inputs/{full,metazoa,viridiplantae}_chronos_correlated/tree_renamed.nw`
 are pruned from `outputs/full_325sp_chronos_over_correlated.nwk`. Run scripts
 40 (model table) → 44 (formatted table), 43 (ASR tree plots).
+
+## 9. Phylogenetic signal of centromere and genome traits (Pagel's λ)
+```
+Rscript scripts/pagels_lambda_per_trait.R data/full_325sp_calibrated_correlatedlambda01.nwk \
+        data/centromere_trait_table_325sp.tsv data/pagels_lambda_per_trait.tsv
+Rscript scripts/plot_pagel_lambda_forest_325sp.R
+```
+`geiger::fitContinuous(model = "lambda")`, λ bounded to [0, 1]; cross-checked with
+`nlme::gls` + `corPagel`; profile-likelihood 95% CI; likelihood-ratio test against λ = 0.
+log10-transformed: monomer length, genome size, chromosome number, total satellite length.
+For species with several centromeric satellite families the dominant family is used.
+The tree file in `data/` still carries the old tip label `ddHotPalu2` for *Heracleum
+sphondylium* (`drHerSpho1` in the deposited tree and in the trait table); that species has
+no trait data, so the script drops it with a warning and the results are unaffected.
+
+| trait | n | λ | 95% CI |
+|---|---|---|---|
+| regimentation | 141 | 0.184 | 0.012–0.565 |
+| HOR score | 141 | 0.203 | 0.024–0.611 |
+| monomer length | 163 | 0.004 | 0–0.227 |
+| total satellite length | 163 | 0.580 | 0.166–0.845 |
+| chromosome number | 163 | 0.770 | 0.581–0.892 |
+| satellite GC | 163 | 0.795 | 0.583–0.906 |
+| genome size | 163 | 0.892 | 0.733–0.963 |
+| genome GC | 163 | 0.998 | 0.986–1 |
+
+This is the analysis reported in the paper. `scripts/trait_pgls_correlations_325sp.R`
+(PGLS trait correlations, `data/trait_phylo_signal_ian.tsv`) is exploratory: it uses a
+different dating of the tree and `phytools::phylosig`, so its λ values differ slightly.

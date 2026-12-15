@@ -1,0 +1,50 @@
+dataset	model	n	from	to	rate_per_My
+Full tree	ER	277	H	Sat	0.000685
+Full tree	ER	277	H	Trans	0.000685
+Full tree	ER	277	Sat	H	0.000685
+Full tree	ER	277	Sat	Trans	0.000685
+Full tree	ER	277	Trans	H	0.000685
+Full tree	ER	277	Trans	Sat	0.000685
+Full tree	SYM	277	H	Sat	0.000219
+Full tree	SYM	277	Sat	H	0.000219
+Full tree	SYM	277	Sat	Trans	0.001755
+Full tree	SYM	277	Trans	Sat	0.001755
+Full tree	ARD	277	Sat	H	0.000236
+Full tree	ARD	277	Sat	Trans	0.001659
+Full tree	ARD	277	Trans	Sat	0.000887
+Full tree	ARD_irrevH	277	Sat	H	0.000236
+Full tree	ARD_irrevH	277	Sat	Trans	0.001659
+Full tree	ARD_irrevH	277	Trans	Sat	0.000887
+Metazoa	ER	165	H	Sat	0.000573
+Metazoa	ER	165	H	Trans	0.000573
+Metazoa	ER	165	Sat	H	0.000573
+Metazoa	ER	165	Sat	Trans	0.000573
+Metazoa	ER	165	Trans	H	0.000573
+Metazoa	ER	165	Trans	Sat	0.000573
+Metazoa	SYM	165	H	Sat	0.000167
+Metazoa	SYM	165	Sat	H	0.000167
+Metazoa	SYM	165	Sat	Trans	0.001462
+Metazoa	SYM	165	Trans	Sat	0.001462
+Metazoa	ARD	165	Sat	H	0.000201
+Metazoa	ARD	165	Sat	Trans	0.014338
+Metazoa	ARD	165	Trans	Sat	0.05393
+Metazoa	ARD_irrevH	165	Sat	H	0.000201
+Metazoa	ARD_irrevH	165	Sat	Trans	0.014338
+Metazoa	ARD_irrevH	165	Trans	Sat	0.05393
+Viridiplantae	ER	77	H	Sat	0.002967
+Viridiplantae	ER	77	H	Trans	0.002967
+Viridiplantae	ER	77	Sat	H	0.002967
+Viridiplantae	ER	77	Sat	Trans	0.002967
+Viridiplantae	ER	77	Trans	H	0.002967
+Viridiplantae	ER	77	Trans	Sat	0.002967
+Viridiplantae	SYM	77	H	Sat	0.000599
+Viridiplantae	SYM	77	Sat	H	0.000599
+Viridiplantae	SYM	77	Sat	Trans	0.007886
+Viridiplantae	SYM	77	Trans	Sat	0.007886
+Viridiplantae	ARD	77	H	Sat	0.005314
+Viridiplantae	ARD	77	Sat	Trans	0.009363
+Viridiplantae	ARD	77	Trans	H	0.000701
+Viridiplantae	ARD	77	Trans	Sat	0.013314
+Viridiplantae	ARD_irrevH	77	Sat	H	0.000601
+Viridiplantae	ARD_irrevH	77	Sat	Trans	0.010165
+Viridiplantae	ARD_irrevH	77	Trans	Sat	0.015603

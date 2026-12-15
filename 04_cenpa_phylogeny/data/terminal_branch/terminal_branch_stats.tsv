@@ -1,0 +1,12 @@
+metric	value
+n_tips_CENP-A	422
+n_tips_H3	897
+n_paired_species	262
+median_TBL_CENP-A	0.200187
+median_TBL_H3	0
+mean_TBL_CENP-A	0.30841
+mean_TBL_H3	0.047724
+wilcoxon_V	33392
+wilcoxon_p	1.19e-40
+species_CENPA_gt_H3	249
+species_H3_gt_CENPA	12

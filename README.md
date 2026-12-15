@@ -9,7 +9,7 @@ architecture, the centromeric histone CENP-A/CENH3, and centromeric satellite DN
 ## Modules
 | | Analysis | What it does | Key output |
 |---|---|---|---|
-| **01** | [Species tree](01_species_tree/) | 325-species tree via FastSpeciesTree (DIAMOND pseudo-alignment → partitioned IQ-TREE) + `chronos` time-calibration (62 TimeTree points, correlated λ=0.1) | calibrated chronogram |
+| **01** | [Species tree](01_species_tree/) | 325-species tree via FastSpeciesTree (DIAMOND pseudo-alignment → partitioned IQ-TREE) + `chronos` time-calibration (62 TimeTree points, correlated λ=0.1); Pagel's λ of centromere and genome traits | calibrated chronogram, λ table |
 | **02** | [ASR](02_asr/) | Mk models of centromere-architecture evolution; alpha–omega cyclical hypothesis | ASR trees, model table |
 | **03** | [Entropy](03_entropy/) | per-position conservation of the CENP-A/CENH3 alignment | positional-entropy profile |
 | **04** | [CENP-A phylogeny](04_cenpa_phylogeny/) | CENP-A/CENH3 vs H3 phylogeny (IQ-TREE VT+G4) + GroupSim | 422 CENP-A / 897 H3 tree |
@@ -18,6 +18,14 @@ architecture, the centromeric histone CENP-A/CENH3, and centromeric satellite DN
 
 Each module's README lists its run order and inputs. Analyses target the **325
 published species** (the calibrated species-tree tips).
+
+The tables behind the paper are deposited at Zenodo (https://zenodo.org/records/24087910,
+`Phylogeny.zip` and `CENH3 analysis.zip`). The scripts that produce them are:
+`01_species_tree/scripts/pagels_lambda_per_trait.R`, `02_asr/scripts/40b_all_models_3state.R`
+(+ `40c`, `40d`), `04_cenpa_phylogeny/scripts/terminal_branch_lengths_cenpa_vs_h3.R`,
+the GroupSim and split-entropy scripts in `04_cenpa_phylogeny/scripts/`, and
+`05_satellite_similarity/scripts/`. Other scripts and tables in this repository are
+exploratory or earlier versions.
 
 ## Data
 - Repo: `github.com/jacgonisa/DToL_phylogenomics`.
