@@ -233,7 +233,7 @@ lpEriAngu1.1	lpEriAngu	Holocentric	Present	diamond	11	1	1	1	0	single_copy	1	1	si
 lpJunEffu1.1	lpJunEffu1	Satellite	Present	diamond	10	1	1	1	0	single_copy	1	1	single_copy	1	6(1 gene)	1	59.2	Zebrafish_CENPA	—	59.2	—	—	—	—	—	—	PASS		lpJunEffu1_SUPER_6_000665.1
 lpJunSqua1.hap1.1	lpJunSqua1	Satellite		miniprot	19	1	1	1	0	single_copy	1	1	single_copy	1	rescue(1 gene)	1	55.3	Zebrafish_CENPA	—	55.3	—	—	—	—	—	—	PASS		lpJunSqua1_rescue18
 lpSciSylv1.hap1.1	lpSciSylv	Holocentric		diamond	11	1	1	1	0	single_copy	1	1	single_copy	1	OZ223724.1(1 gene)	1	48.8	Zebrafish_CENPA	—	48.8	—	—	—	—	—	—	PASS		lpSciSylv_ENA|OZ223724|OZ223724.1_000621.1
-lpTriCesp1.1	lpTriCesp	Unknown	Present	diamond	12	1	1	1	0	single_copy	1	1	single_copy	1	OZ238316.1(1 gene)	1	55.3	Zebrafish_CENPA	—	55.3	—	—	—	—	—	—	PASS		lpTriCesp_ENA|OZ238316|OZ238316.1_000144.1
+lpTriCesp1.1	lpTriCesp	Holocentric	Present	diamond	12	1	1	1	0	single_copy	1	1	single_copy	1	OZ238316.1(1 gene)	1	55.3	Zebrafish_CENPA	—	55.3	—	—	—	—	—	—	PASS		lpTriCesp_ENA|OZ238316|OZ238316.1_000144.1
 lsIriFoet1_GCA_964204905	lsIriFoet1_GCA_964204905	?	?	?	?	?	1	1	0	single_copy	1	1	single_copy	1	Chr5(1 gene)	1	42.6	Zebrafish_CENPA	—	42.6	—	—	—	—	—	—	PASS		lsIriFoet1_GCA_964204905_chr_Chr5_001067.1
 mCanLor1.2	mCanLor1	Satellite	Absent	diamond	27	1	1	1	0	single_copy	1	1	single_copy	1	17(1 gene)	1	57.9	Human_CENPA	57.9	—	—	—	—	—	—	—	PASS	Sequences present in curated set but species called Absent in phylogenetic profiling tree	mCanLor1_chr_17_000422.1
 mCerEla1_chunk1	mCerEla1_chunk1	?	?	?	?	?	1	1	0	single_copy	1	1	single_copy	1	11(1 gene)	1	83.3	Human_CENPA	83.3	—	—	—	—	—	—	—	PASS		mCerEla1_chunk1_chr_11_000215.1
