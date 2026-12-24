@@ -321,7 +321,7 @@ lpSchTabe1.hap1.1	Schoenoplectus	tabernaemontani	Monocots	Viridiplantae	Holocent
 lpSchTriq1.1	Schoenoplectus	triqueter	Monocots	Viridiplantae	Holocentric	Present	2	low_copy
 lpSciSylv1.hap1.1	Scirpus	sylvaticus	Monocots	Viridiplantae	Holocentric		1	single_copy
 lpSpaEmer1.hap1.1	Sparganium	emersum	Monocots	Viridiplantae	Transposon		2	low_copy
-lpTriCesp1.1	Trichophorum	cespitosum	Monocots	Viridiplantae	Unknown	Present	1	single_copy
+lpTriCesp1.1	Trichophorum	cespitosum	Monocots	Viridiplantae	Holocentric	Present	1	single_copy
 laTriMari1.1	Triglochin	maritima	Monocots	Viridiplantae	Satellite/transposon	Present	2	low_copy
 rosCan					?	?	5	expanded
 icMelMelo1_chunk1					?	?	2	low_copy
