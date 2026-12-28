@@ -1,0 +1,29 @@
+Loaded HyphAeon-Gen checkpoint on device=cuda
+Extracting K=4 phylogenetically dispersed float32 ESM-2 (650M) priors for CENH3_367 (L=135, N=367)...
+Downloading: "https://dl.fbaipublicfiles.com/fair-esm/models/esm2_t33_650M_UR50D.pt" to /home/jg2070/.cache/torch/hub/checkpoints/esm2_t33_650M_UR50D.pt
+Downloading: "https://dl.fbaipublicfiles.com/fair-esm/regression/esm2_t33_650M_UR50D-contact-regression.pt" to /home/jg2070/.cache/torch/hub/checkpoints/esm2_t33_650M_UR50D-contact-regression.pt
+
+=== HyphAeon-Gen Ladder Summary: CENH3_367 (L=135 codons, N=367 taxa, tree=user_newick) ===
+Model / Rung                    Params     Tree LogL   LL/codon           BIC
+-----------------------------------------------------------------------------
+Rung0_MG94_CF3x4_MultiHit            2     -87635.34  -649.1507      175292.0
+Rung1_Sitewise_FEL                 271     -84377.63  -625.0195      171643.6
+Rung2a_Dispersed_K4_ESM2             3     -83516.54  -618.6410      167065.1
+Rung2b_Sitewise_ExcessFEL          272     -81878.63  -606.5084      166656.3
+Rung3_HyphAeon_Site                  1     -82677.40  -612.4252      165365.5
+Rung4_HyphAeon_SparseJ               1           N/A        N/A           N/A
+
+Rung 4 Sparse-J diagnostics: pair-bridge delta = +43.01+-1.54 nats (ESS=31.01) | active edges = 1039 (15.39 partners/site) | mean coupled rho = 1.040 | 61^L detailed balance err = 2.27e-13
+
+Top 8 active Rung-4 Sparse-J epistatic pairs (1-based codon coordinates):
+Rank Pair           Sep  ||J||_F  ESM2_C  Aeon_z  CoMut_Br Top compensatory states
+   1 F69-A91         22    3.442   0.092    0.06         1 GL(+0.37);GI(+0.33);IL(+0.32)
+   2 Q57-A91         34    2.980   0.007    4.77         3 VL(+0.34);FL(+0.34);VR(+0.33)
+   3 A94-Q96          2    2.902   0.000    4.31         7 LF(+0.36);LN(+0.36);LV(+0.36)
+   4 Q57-S59          2    2.892   0.000    0.75        10 VV(+0.43);FV(+0.41);GV(+0.38)
+   5 Q96-A98          2    2.780   0.000   -0.35         3 FR(+0.35);FL(+0.34);NL(+0.34)
+   6 A91-Q96          5    2.771   0.003    4.90         5 LF(+0.32);LV(+0.31);LN(+0.31)
+   7 E75-A91         16    2.635   0.013    7.95         4 RL(+0.38);RR(+0.37);RF(+0.32)
+   8 Q96-E97          1    2.610   0.043    1.81         4 FR(+0.35);GR(+0.31);IR(+0.31)
+
+Saved summary.json, sites.csv, epistatic_pairs.csv, tree.nwk, landscape.npz, run_manifest.json, and landscape.hyphy3.json -> runs/cenh3_367

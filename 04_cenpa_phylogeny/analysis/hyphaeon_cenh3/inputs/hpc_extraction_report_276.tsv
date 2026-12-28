@@ -1,0 +1,277 @@
+id	species	status	gff	genome	cds_len	mod3	atg	stop	note
+bAccGen1_chr_36_000029.1	bAccGen1	ok	bAccGen1_helixer.gff	bAccGen1.1.fa	345	1	1	1	
+bGalGal1_rescue20	bGalGal1	no_helixer_match							
+bGalGal1_rescue6	bGalGal1	no_helixer_match							
+bTaeGut1_chr_30_000089.1	bTaeGut1	ok	bTaeGut1_helixer.gff	bTaeGut1.4.fa	396	1	1	1	
+bTaeGut1_chr_W_000142.1	bTaeGut1	ok	bTaeGut1_helixer.gff	bTaeGut1.4.fa	444	1	1	1	
+caAndHook_ENA|OZ246429|OZ246429.1_000197.1	caAndHook	ok	caAndHook_helixer.gff	caAndHook4.1.fasta	615	1	1	1	
+cbCalCord2_ENA|OZ209165|OZ209165.1_000787.1	cbCalCord2	ok	cbCalCord2_helixer.gff	cbCalCord2.1.fasta	405	1	1	1	
+cbCalCord2_ENA|OZ209167|OZ209167.1_000760.1	cbCalCord2	ok	cbCalCord2_helixer.gff	cbCalCord2.1.fasta	366	1	1	1	
+cbCalCord2_ENA|OZ209170|OZ209170.1_000696.1	cbCalCord2	ok	cbCalCord2_helixer.gff	cbCalCord2.1.fasta	459	1	1	1	
+cbCalCord2_ENA|OZ209173|OZ209173.1_000634.1	cbCalCord2	ok	cbCalCord2_helixer.gff	cbCalCord2.1.fasta	405	1	1	1	
+cbHylTriq_ENA|OZ249201|OZ249201.1_003282.1	cbHylTriq	ok	cbHylTriq_helixer.gff	cbHylTriq8.1.fasta	408	1	1	1	
+cbHylTriq_ENA|OZ249204|OZ249204.1_001870.1	cbHylTriq	ok	cbHylTriq_helixer.gff	cbHylTriq8.1.fasta	387	1	1	1	
+cbIsoPulc3_ENA|OZ210564|OZ210564.1_001813.1	cbIsoPulc3	ok	cbIsoPulc3_helixer.gff	cbIsoPulc3.1.fasta	405	1	1	1	
+cbIsoPulc3_ENA|OZ210566|OZ210566.1_001820.1	cbIsoPulc3	ok	cbIsoPulc3_helixer.gff	cbIsoPulc3.1.fasta	405	1	1	1	
+cbIsoPulc3_ENA|OZ210567|OZ210567.1_000808.1	cbIsoPulc3	ok	cbIsoPulc3_helixer.gff	cbIsoPulc3.1.fasta	396	1	1	1	
+cbIsoPulc3_ENA|OZ210568|OZ210568.1_000797.1	cbIsoPulc3	ok	cbIsoPulc3_helixer.gff	cbIsoPulc3.1.fasta	405	1	1	1	
+cbPolSexa_ENA|OZ222685|OZ222685.1_001054.1	cbPolSexa	ok	cbPolSexa_helixer.gff	cbPolSexa1.1.fasta	138	1	1	1	
+cbPolSexa_ENA|OZ222686|OZ222686.1_001111.1	cbPolSexa	ok	cbPolSexa_helixer.gff	cbPolSexa1.1.fasta	186	1	1	1	
+cbRhyConf_ENA|OZ259491|OZ259491.1_000841.1	cbRhyConf	ok	cbRhyConf_helixer.gff	cbRhyConf1.1.fasta	477	1	1	1	
+cbRhyConf_ENA|OZ259494|OZ259494.1_000729.1	cbRhyConf	ok	cbRhyConf_helixer.gff	cbRhyConf1.1.fasta	216	1	1	1	
+cjHerHutc3_rescue15	cjHerHutc3	no_helixer_match							
+cmLunCruc20_rescue8	cmLunCruc20	no_helixer_match							
+csSphGirg_ENA|OZ244420|OZ244420.1_000789.1	csSphGirg	ok	csSphGirg_helixer.gff	csSphGirg1.1.fasta	402	1	1	1	
+daSamNigr1_nigra_SamNigr_chr17_000158.1	daSamNigr1	no_helixer_match							
+daSolDulc1_SUPER_4_000765.1	daSolDulc1	ok	daSolDulc1_helixer.gff	daSolDulc1.1.fa	447	1	1	1	
+daTanVulg1_GCA_964264315_chr_Chr8_000942.1	daTanVulg1	no_helixer_match							
+daTanVulg1_GCA_964264315_chr_Chr9_009480.1	daTanVulg1	no_helixer_match							
+dcAreSerp_ENA|OZ174158|OZ174158.1_003483.1	dcAreSerp	ok	dcAreSerp_helixer.gff	dcAreSerp1.hap1.1.fasta	459	1	1	1	Error: no genomic sequence available (check -g option!).
+dcAreSerp_ENA|OZ174166|OZ174166.1_000051.1	dcAreSerp	ok	dcAreSerp_helixer.gff	dcAreSerp1.hap1.1.fasta	459	1	1	1	Error: no genomic sequence available (check -g option!).
+dcMoeTrin_ENA|OZ066944|OZ066944.1_002309.1	dcMoeTrin	ok	dcMoeTrin_helixer.gff	dcMoeTrin1.hap1.1.fasta	468	1	1	1	Error: no genomic sequence available (check -g option!).
+dcPolAvic1_chr_6_001888.1	dcPolAvic1	ok	dcPolAvic1_helixer.gff	dcPolAvic1.1.fa	771	1	1	1	
+dcPolAvic1_chr_9_001133.1	dcPolAvic1	ok	dcPolAvic1_helixer.gff	dcPolAvic1.1.fa	600	1	1	1	
+dcPolTetr_ENA|OZ251114|OZ251114.1_000944.1	dcPolTetr	ok	dcPolTetr_helixer.gff	dcPolTetr1.hap1.1.fasta	489	1	1	1	Error: no genomic sequence available (check -g option!).
+dcPolTetr_ENA|OZ251117|OZ251117.1_002414.1	dcPolTetr	ok	dcPolTetr_helixer.gff	dcPolTetr1.hap1.1.fasta	468	1	1	1	Error: no genomic sequence available (check -g option!).
+dcPolTetr_ENA|OZ251127|OZ251127.1_002546.1	dcPolTetr	ok	dcPolTetr_helixer.gff	dcPolTetr1.hap1.1.fasta	540	1	1	1	Error: no genomic sequence available (check -g option!).
+dcPolTetr_ENA|OZ251134|OZ251134.1_000830.1	dcPolTetr	ok	dcPolTetr_helixer.gff	dcPolTetr1.hap1.1.fasta	423	1	1	1	Error: no genomic sequence available (check -g option!).
+dcSpeMari_ENA|OY804549|OY804549.1_000611.1	dcSpeMari	ok	dcSpeMari_helixer.gff	dcSpeMari1.1.fasta	474	1	1	1	Error: no genomic sequence available (check -g option!).
+dcSpeMari_ENA|OY804556|OY804556.1_000562.1	dcSpeMari	ok	dcSpeMari_helixer.gff	dcSpeMari1.1.fasta	453	1	1	1	Error: no genomic sequence available (check -g option!).
+ddBarVulg_ENA|OY763889|OY763889.1_002303.1	ddBarVulg	ok	ddBarVulg_helixer.gff	ddBarVulg1.1.fasta	531	1	1	1	Error: no genomic sequence available (check -g option!).
+ddCarHirs_ENA|OZ156418|OZ156418.1_004759.1	ddCarHirs	ok	ddCarHirs_helixer.gff	ddCarHirs1.hap1.1.fasta	525	1	1	1	
+ddHotPalu_ENA|OZ247575|OZ247575.1_000886.1	ddHotPalu	ok	ddHotPalu_helixer.gff	ddHotPalu2.hap1.1.fasta	483	1	1	1	Error: no genomic sequence available (check -g option!).
+ddPopNigr_ENA|OX637673|OX637673.1_000534.1	ddPopNigr	ok	ddPopNigr_helixer.gff	ddPopNigr1.1.fasta	1782	1	1	1	
+dhCorColu_ENA|OZ247468|OZ247468.1_002291.1	dhCorColu	ok	dhCorColu_helixer.gff	dhCorColu1.hap1.1.fasta	627	1	1	1	Error: no genomic sequence available (check -g option!).
+dmAquVulg_ENA|OZ198186|OZ198186.1_002113.1	dmAquVulg	ok	dmAquVulg_helixer.gff	dmAquVulg1.hap1.1.fasta	402	1	1	1	Error: no genomic sequence available (check -g option!).
+dmAquVulg_ENA|OZ198186|OZ198186.1_002249.1	dmAquVulg	ok	dmAquVulg_helixer.gff	dmAquVulg1.hap1.1.fasta	417	1	1	1	Error: no genomic sequence available (check -g option!).
+dmBerVulg_ENA|OY747126|OY747126.1_000149.1	dmBerVulg	ok	dmBerVulg_helixer.gff	dmBerVulg1.1.fasta	423	1	1	1	Error: no genomic sequence available (check -g option!).
+dmBerVulg_ENA|OY747131|OY747131.1_000095.1	dmBerVulg	ok	dmBerVulg_helixer.gff	dmBerVulg1.1.fasta	597	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239688|OZ239688.1_000081.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	438	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239688|OZ239688.1_004868.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	408	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239695|OZ239695.1_002226.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	468	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239695|OZ239695.1_002366.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	459	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239702|OZ239702.1_000088.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	429	1	1	1	Error: no genomic sequence available (check -g option!).
+dmThaMinu_ENA|OZ239702|OZ239702.1_004154.1	dmThaMinu	ok	dmThaMinu_helixer.gff	dmThaMinu1.hap1.1.fasta	408	1	1	1	Error: no genomic sequence available (check -g option!).
+drAstGlyc_ENA|OY754307|OY754307.1_003561.1	drAstGlyc	ok	drAstGlyc_helixer.gff	drAstGlyc1.1.fasta	369	1	1	1	Error: no genomic sequence available (check -g option!).
+drAstGlyc_ENA|OY754311|OY754311.1_002329.1	drAstGlyc	ok	drAstGlyc_helixer.gff	drAstGlyc1.1.fasta	462	1	1	1	Error: no genomic sequence available (check -g option!).
+drFilUlma1_SUPER_7_003538.1	drFilUlma1	ok	drFilUlma1_helixer.gff	drFilUlma1.1.fa	138	1	1	1	
+drGeuRiva_ENA|OZ123678|OZ123678.1_001365.1	drGeuRiva	ok	drGeuRiva_helixer.gff	drGeuRiva1.hap1.1.fasta	363	1	1	1	Error: no genomic sequence available (check -g option!).
+drGeuRiva_ENA|OZ123680|OZ123680.1_001094.1	drGeuRiva	ok	drGeuRiva_helixer.gff	drGeuRiva1.hap1.1.fasta	498	1	1	1	Error: no genomic sequence available (check -g option!).
+drHedHeli1_SUPER_9_001915.1	drHedHeli1	ok	drHedHeli1_helixer.gff	drHedHeli1.1.fa	675	1	1	1	
+drMalDome5_chr_1_001959.1	drMalDome5	ok	drMalDome5_helixer.gff	drMalDome5.1.fa	231	1	1	1	
+drMalSylv7_chr_1_001941.1	drMalSylv7	ok	drMalSylv7_helixer.gff	drMalSylv7.1.fa	231	1	1	1	
+fAciRut3_chr_8_000087.1	fAciRut3	ok	fAciRut3_helixer.gff	fAciRut3.2.fa	312	1	1	1	
+fDanRer4_rescue15	fDanRer4	no_helixer_match							
+gdRhiKalk_ENA|OZ066571|OZ066571.1_000618.1	gdRhiKalk	ok	gdRhiKalk_helixer.gff	gdRhiKalk1.hap1.1.fasta	450	1	1	1	
+gfAgrPrae_ENA|OZ024843|OZ024843.1_000498.1	gfAgrPrae	ok	gfAgrPrae_helixer.gff	gfAgrPrae1.1.fasta	516	1	1	1	
+gfAmaRube_ENA|OZ253841|OZ253841.1_000338.1	gfAmaRube	ok	gfAmaRube_helixer.gff	gfAmaRube1.hap1.1.fasta	513	1	1	1	
+gfAurGent_ENA|OZ219433|OZ219433.1_000391.1	gfAurGent	ok	gfAurGent_helixer.gff	gfAurGent2.1.fasta	522	1	1	1	
+gfBolQuer_ENA|OZ037959|OZ037959.1_000523.1	gfBolQuer	ok	gfBolQuer_helixer.gff	gfBolQuer1.1.fasta	618	1	1	1	
+gfButSuba_ENA|OZ171983|OZ171983.1_000285.1	gfButSuba	ok	gfButSuba_helixer.gff	gfButSuba1.1.fasta	543	1	1	1	
+gfChlBrun_ENA|OY756142|OY756142.1_001179.1	gfChlBrun	ok	gfChlBrun_helixer.gff	gfChlBrun1.1.fasta	504	1	1	1	
+gfChlBrun_ENA|OY756145|OY756145.1_000837.1	gfChlBrun	ok	gfChlBrun_helixer.gff	gfChlBrun1.1.fasta	999	1	1	1	
+gfClaFumo_ENA|OX637797|OX637797.1_001227.1	gfClaFumo	ok	gfClaFumo_helixer.gff	gfClaFumo1.1.fasta	522	1	1	1	
+gfCopMica_ENA|OX596337|OX596337.1_000468.1	gfCopMica	ok	gfCopMica_helixer.gff	gfCopMica1.1.fasta	429	1	1	1	
+gfCorTriu_ENA|OZ254914|OZ254914.1_001427.1	gfCorTriu	ok	gfCorTriu_helixer.gff	gfCorTriu1.hap1.1.fasta	558	1	1	1	
+gfEntClyp_ENA|OY751494|OY751494.2_001237.1	gfEntClyp	ok	gfEntClyp_helixer.gff	gfEntClyp1.2.fasta	540	1	1	1	
+gfFlaVelt_ENA|OX246725|OX246725.2_000559.1	gfFlaVelt	ok	gfFlaVelt_helixer.gff	gfFlaVelt1.2.fasta	468	1	1	1	
+gfGanResi_ENA|OZ026793|OZ026793.1_000441.1	gfGanResi	ok	gfGanResi_helixer.gff	gfGanResi1.1.fasta	546	1	1	1	
+gfGliIrri_ENA|OZ209112|OZ209112.1_000922.1	gfGliIrri	ok	gfGliIrri_helixer.gff	gfGliIrri2.hap1.1.fasta	567	1	1	1	
+gfHerErin_ENA|OZ255410|OZ255410.1_001154.1	gfHerErin	ok	gfHerErin_helixer.gff	gfHerErin3.1.fasta	552	1	1	1	
+gfHygPuni_ENA|OY744464|OY744464.1_000972.1	gfHygPuni	ok	gfHygPuni_helixer.gff	gfHygPuni3.1.fasta	576	1	1	1	
+gfInoObsi1_rescue1	gfInoObsi1	no_helixer_match							
+gfLacBlen_ENA|OZ173892|OZ173892.1_001889.1	gfLacBlen	ok	gfLacBlen_helixer.gff	gfLacBlen1.hap1.1.fasta	564	1	1	1	
+gfLaeSulp1_chr_3_001113.1	gfLaeSulp1	ok	gfLaeSulp1_helixer.gff	gfLaeSulp1.1.fa	552	1	1	1	
+gfLepSord_ENA|OZ173907|OZ173907.1_000405.1	gfLepSord	ok	gfLepSord_helixer.gff	gfLepSord1.hap1.1.fasta	471	1	1	1	
+gfPanStip_ENA|OZ234881|OZ234881.1_000994.1	gfPanStip	ok	gfPanStip_helixer.gff	gfPanStip1.1.fasta	504	1	1	1	
+gfPhaAlbo_ENA|OZ244511|OZ244511.1_001311.1	gfPhaAlbo	ok	gfPhaAlbo_helixer.gff	gfPhaAlbo1.hap1.1.fasta	537	1	1	1	
+gfPorCaly_ENA|OX621163|OX621163.1_001385.1	gfPorCaly	ok	gfPorCaly_helixer.gff	gfPorCaly1.1.fasta	567	1	1	1	
+gfRamCorn_ENA|OZ204861|OZ204861.1_000494.1	gfRamCorn	ok	gfRamCorn_helixer.gff	gfRamCorn1.1.fasta	522	1	1	1	
+gfRusVesc_ENA|OZ222408|OZ222408.1_000501.1	gfRusVesc	ok	gfRusVesc_helixer.gff	gfRusVesc1.hap1.1.fasta	597	1	1	1	
+gfSpaMino_ENA|OZ241197|OZ241197.1_000468.1	gfSpaMino	ok	gfSpaMino_helixer.gff	gfSpaMino1.hap1.1.fasta	474	1	1	1	
+gfTauPull_ENA|OX637621|OX637621.1_000414.1	gfTauPull	ok	gfTauPull_helixer.gff	gfTauPull1.1.fasta	588	1	1	1	
+gfTriHemi_ENA|OZ035929|OZ035929.1_004158.1	gfTriHemi	ok	gfTriHemi_helixer.gff	gfTriHemi4.1.fasta	516	1	1	1	
+gfVolSurr_ENA|OX637785|OX637785.1_000318.1	gfVolSurr	ok	gfVolSurr_helixer.gff	gfVolSurr1.1.fasta	516	1	1	1	
+glClaSqua_ENA|OX392377|OX392377.1_000406.1	glClaSqua	ok	glClaSqua_helixer.gff	glClaSqua9.2.fasta	498	1	1	1	
+glEphLana_ENA|OZ220093|OZ220093.1_000567.1	glEphLana	ok	glEphLana_helixer.gff	glEphLana1.1.fasta	468	1	1	1	
+glFlaMari_ENA|OZ245344|OZ245344.1_000366.1	glFlaMari	ok	glFlaMari_helixer.gff	glFlaMari1.1.fasta	492	1	1	1	
+glPlaGlau_ENA|OY745767|OY745767.1_000113.1	glPlaGlau	ok	glPlaGlau_helixer.gff	glPlaGlau9.1.fasta	495	1	1	1	
+glRamSili_ENA|OZ244601|OZ244601.1_000145.1	glRamSili	ok	glRamSili_helixer.gff	glRamSili2.1.fasta	450	1	1	1	
+glUmbDeus_ENA|OZ203553|OZ203553.1_000040.1	glUmbDeus	ok	glUmbDeus_helixer.gff	glUmbDeus1.1.fasta	540	1	1	1	
+gpAraPeru_ENA|OX453235|OX453235.1_001116.1	gpAraPeru	ok	gpAraPeru_helixer.gff	gpAraPeru1.1.fasta	546	1	1	1	
+grLepFlav_ENA|OY756934|OY756934.1_000276.1	grLepFlav	ok	grLepFlav_helixer.gff	grLepFlav1.1.fasta	423	1	1	1	
+grSimLame_ENA|OZ124170|OZ124170.1_001450.1	grSimLame	ok	grSimLame_helixer.gff	grSimLame1.1.fasta	414	1	1	1	
+gyLeoLubr_ENA|OZ251269|OZ251269.1_001509.1	gyLeoLubr	ok	gyLeoLubr_helixer.gff	gyLeoLubr2.1.fasta	480	1	1	1	
+gzEntParv_ENA|OY752141|OY752141.1_001087.1	gzEntParv	ok	gzEntParv_helixer.gff	gzEntParv1.1.fasta	486	1	1	1	
+ibEctPall_ENA|OZ060426|OZ060426.1_002102.1	ibEctPall	ok	ibEctPall_helixer.gff	ibEctPall1.hap1.1.fasta	840	1	1	1	Error: no genomic sequence available (check -g option!).
+icAgoFuli_ENA|OX384032|OX384032.1_000698.1	icAgoFuli	ok	icAgoFuli_helixer.gff	icAgoFuli1.1.fasta	399	1	1	1	Error: no genomic sequence available (check -g option!).
+icAgrCyan_ENA|OX376705|OX376705.1_000328.1	icAgrCyan	ok	icAgrCyan_helixer.gff	icAgrCyan1.1.fasta	444	1	1	1	Error: no genomic sequence available (check -g option!).
+icCarProb_ENA|OY728582|OY728582.1_000098.1	icCarProb	ok	icCarProb_helixer.gff	icCarProb1.1.fasta	447	1	1	1	Error: no genomic sequence available (check -g option!).
+icCetAura_ENA|OX421884|OX421884.1_001655.1	icCetAura	ok	icCetAura_helixer.gff	icCetAura1.1.fasta	456	1	1	1	Error: no genomic sequence available (check -g option!).
+icCocSept1_chr_5_001216.1	icCocSept1	ok	icCocSept1_helixer.gff	icCocSept1.1.fa	546	1	1	1	
+icCocSept1_chr_9_000347.1	icCocSept1	ok	icCocSept1_helixer.gff	icCocSept1.1.fa	426	1	1	1	
+icHarAxyr1_chr_5_000796.1	icHarAxyr1	ok	icHarAxyr1_helixer.gff	icHarAxyr1.1.fa	612	1	1	1	
+icLeiSpin1_chr_3_000647.1	icLeiSpin1	ok	icLeiSpin1_helixer.gff	icLeiSpin1.1.fa	732	1	1	1	
+icMalBipu1_chr_7_001980.1	icMalBipu1	ok	icMalBipu1_helixer.gff	icMalBipu1.1.fa	654	1	1	1	
+icNicInve_ENA|OY735145|OY735145.1_000124.1	icNicInve	ok	icNicInve_helixer.gff	icNicInve2.1.fasta	534	1	1	1	Error: no genomic sequence available (check -g option!).
+icNicInve_ENA|OY735145|OY735145.1_001118.1	icNicInve	ok	icNicInve_helixer.gff	icNicInve2.1.fasta	450	1	1	1	Error: no genomic sequence available (check -g option!).
+icOphArdo1_chr_9_001253.1	icOphArdo1	ok	icOphArdo1_helixer.gff	icOphArdo1.1.fa	411	1	1	1	
+icPhiCogn1_chr_2_000231.1	icPhiCogn1	ok	icPhiCogn1_helixer.gff	icPhiCogn1.1.fa	531	1	1	1	
+icQueLate_ENA|OZ202138|OZ202138.1_000095.1	icQueLate	ok	icQueLate_helixer.gff	icQueLate1.hap1.1.fasta	483	1	1	1	Error: no genomic sequence available (check -g option!).
+icQueLate_ENA|OZ202138|OZ202138.1_000096.1	icQueLate	ok	icQueLate_helixer.gff	icQueLate1.hap1.1.fasta	546	1	1	1	Error: no genomic sequence available (check -g option!).
+idAcrOrbc_ENA|OX375757|OX375757.1_003946.1	idAcrOrbc	ok	idAcrOrbc_helixer.gff	idAcrOrbc1.1.fasta	1404	1	1	1	Error: no genomic sequence available (check -g option!).
+idAntAnth_ENA|OZ020117|OZ020117.1_000057.1	idAntAnth	ok	idAntAnth_helixer.gff	idAntAnth1.1.fasta	594	1	1	1	Error: no genomic sequence available (check -g option!).
+idAntAnth_ENA|OZ020118|OZ020118.1_000838.1	idAntAnth	ok	idAntAnth_helixer.gff	idAntAnth1.1.fasta	594	1	1	1	Error: no genomic sequence available (check -g option!).
+idAthIbis_ENA|OY282608|OY282608.2_000202.1	idAthIbis	ok	idAthIbis_helixer.gff	idAthIbis2.2.fasta	852	1	1	1	Error: no genomic sequence available (check -g option!).
+idBelPand1_chr_5_001847.1	idBelPand1	ok	idBelPand1_helixer.gff	idBelPand1.1.fa	837	1	1	1	
+idBibMarc1_chr_1_003965.1	idBibMarc1	ok	idBibMarc1_helixer.gff	idBibMarc1.1.fa	582	1	1	1	
+idBomDisc1_chr_5_001452.1	idBomDisc1	ok	idBomDisc1_helixer.gff	idBomDisc1.1.fa	462	1	1	1	
+idGymRotn1_chr_4_000249.1	idGymRotn1	ok	idGymRotn1_helixer.gff	idGymRotn1.1.fa	729	1	1	1	
+idHydCyrt_ENA|OY282513|OY282513.1_000785.1	idHydCyrt	ok	idHydCyrt_helixer.gff	idHydCyrt1.1.fasta	531	1	1	1	Error: no genomic sequence available (check -g option!).
+idHydCyrt_ENA|OY282516|OY282516.1_003117.1	idHydCyrt	ok	idHydCyrt_helixer.gff	idHydCyrt1.1.fasta	933	1	1	1	Error: no genomic sequence available (check -g option!).
+idMacAtri3_chr_3_000129.1	idMacAtri3	ok	idMacAtri3_helixer.gff	idMacAtri3.1.fa	660	1	1	1	
+idMelRora_ENA|OY757189|OY757189.1_001146.1	idMelRora	ok	idMelRora_helixer.gff	idMelRora1.1.fasta	543	1	1	1	Error: no genomic sequence available (check -g option!).
+idMelRora_ENA|OY757191|OY757191.1_002937.1	idMelRora	ok	idMelRora_helixer.gff	idMelRora1.1.fasta	852	1	1	1	Error: no genomic sequence available (check -g option!).
+idPamGerm_ENA|OZ271770|OZ271770.1_002373.1	idPamGerm	ok	idPamGerm_helixer.gff	idPamGerm1.hap1.1.fasta	678	1	1	1	Error: no genomic sequence available (check -g option!).
+idPheCory1_chr_3_002281.1	idPheCory1	ok	idPheCory1_helixer.gff	idPheCory1.1.fa	600	1	1	1	
+idPheCory1_chr_4_004047.1	idPheCory1	ok	idPheCory1_helixer.gff	idPheCory1.1.fa	582	1	1	1	
+idPhyMeln1_chr_5_000338.1	idPhyMeln1	ok	idPhyMeln1_helixer.gff	idPhyMeln1.1.fa	819	1	1	1	
+idProAzur1_chr_3_003119.1	idProAzur1	ok	idProAzur1_helixer.gff	idProAzur1.1.fa	855	1	1	1	
+idSarRose1_chr_5_000019.1	idSarRose1	ok	idSarRose1_helixer.gff	idSarRose1.1.fa	762	1	1	1	
+idSicFerr1_chr_X_001254.1	idSicFerr1	ok	idSicFerr1_helixer.gff	idSicFerr1.1.fa	588	1	1	1	
+idSphTaen1_chr_1_003521.1	idSphTaen1	ok	idSphTaen1_helixer.gff	idSphTaen1.1.fa	621	1	1	1	
+idSphTaen1_chr_1_004640.1	idSphTaen1	ok	idSphTaen1_helixer.gff	idSphTaen1.1.fa	705	1	1	1	
+idSphTaen1_chr_3_003127.1	idSphTaen1	ok	idSphTaen1_helixer.gff	idSphTaen1.1.fa	711	1	1	1	
+idStoLuna1_chr_5_001561.1	idStoLuna1	ok	idStoLuna1_helixer.gff	idStoLuna1.1.fa	900	1	1	1	
+idTacFera2_chr_5_003539.1	idTacFera2	ok	idTacFera2_helixer.gff	idTacFera2.1.fa	732	1	1	1	
+ieCloDipt_ENA|OX451259|OX451259.1_003690.1	ieCloDipt	ok	ieCloDipt_helixer.gff	ieCloDipt1.1.fasta	444	1	1	1	Error: no genomic sequence available (check -g option!).
+ieEcdTorr_ENA|OX439129|OX439129.1_002001.1	ieEcdTorr	ok	ieEcdTorr_helixer.gff	ieEcdTorr1.1.fasta	462	1	1	1	Error: no genomic sequence available (check -g option!).
+ieProBifi_ENA|OZ259029|OZ259029.1_000982.1	ieProBifi	ok	ieProBifi_helixer.gff	ieProBifi2.1.fasta	462	1	1	1	Error: no genomic sequence available (check -g option!).
+ieSipAlte_ENA|OX463780|OX463780.1_001724.1	ieSipAlte	ok	ieSipAlte_helixer.gff	ieSipAlte2.1.fasta	405	1	1	1	Error: no genomic sequence available (check -g option!).
+ieSipAlte_ENA|OX463781|OX463781.1_002064.1	ieSipAlte	ok	ieSipAlte_helixer.gff	ieSipAlte2.1.fasta	426	1	1	1	Error: no genomic sequence available (check -g option!).
+ipLeuNigr2_chr_4_001830.1	ipLeuNigr2	ok	ipLeuNigr2_helixer.gff	ipLeuNigr2.1.fa	612	1	1	1	
+ipNemPict2_chr_10_000110.1	ipNemPict2	ok	ipNemPict2_helixer.gff	ipNemPict2.1.fa	1479	1	1	1	
+iyAbiCand_ENA|OZ125712|OZ125712.1_000871.1	iyAbiCand	ok	iyAbiCand_helixer.gff	iyAbiCand1.1.fasta	426	1	1	1	Error: no genomic sequence available (check -g option!).
+iyAncNigr1_rescue8	iyAncNigr1	no_helixer_match							
+iyAndDors1_rescue9	iyAndDors1	no_helixer_match							
+iyCoeConi_ENA|OX392454|OX392454.1_000765.1	iyCoeConi	ok	iyCoeConi_helixer.gff	iyCoeConi1.1.fasta	381	1	1	1	Error: no genomic sequence available (check -g option!).
+iyLasVill_ENA|OZ020497|OZ020497.1_000536.1	iyLasVill	ok	iyLasVill_helixer.gff	iyLasVill1.1.fasta	345	1	1	1	Error: no genomic sequence available (check -g option!).
+iyMacAlbo_ENA|OX451212|OX451212.1_000425.1	iyMacAlbo	ok	iyMacAlbo_helixer.gff	iyMacAlbo1.1.fasta	426	1	1	1	Error: no genomic sequence available (check -g option!).
+iyPemLugu_ENA|OW121818|OW121818.1_000487.1	iyPemLugu	ok	iyPemLugu_helixer.gff	iyPemLugu1.1.fasta	420	1	1	1	Error: no genomic sequence available (check -g option!).
+iyPriPert_ENA|OZ012653|OZ012653.1_000800.1	iyPriPert	ok	iyPriPert_helixer.gff	iyPriPert1.1.fasta	405	1	1	1	Error: no genomic sequence available (check -g option!).
+iyVulBima_ENA|OZ249107|OZ249107.1_000472.1	iyVulBima	ok	iyVulBima_helixer.gff	iyVulBima1.1.fasta	426	1	1	1	Error: no genomic sequence available (check -g option!).
+jrHalOcto1_rescue18	jrHalOcto1	no_helixer_match							
+laAliPlan1_ENA_OY856409__000374.1	laAliPlan1	no_helixer_match							
+laApoDist1_Chr3_000391.1	laApoDist1	no_helixer_match							
+laLemMinu1_ENA|OZ204783|OZ204783.1_000776.1	laLemMinu1	ok	laLemMinu1_helixer.gff	laLemMinu1.hap1.1.fasta	597	1	1	1	
+laPotNata_ENA|OZ242055|OZ242055.1_001789.1	laPotNata	ok	laPotNata_helixer.gff	laPotNata1.hap1.1.fasta	366	1	1	1	
+laPotNata_ENA|OZ242056|OZ242056.1_002267.1	laPotNata	ok	laPotNata_helixer.gff	laPotNata1.hap1.1.fasta	696	1	1	1	
+laTriMari_ENA|OY821770|OY821770.1_001192.1	laTriMari	ok	laTriMari_helixer.gff	laTriMari1.1.fasta	522	1	1	1	
+laTriMari_ENA|OY821779|OY821779.1_001097.1	laTriMari	ok	laTriMari_helixer.gff	laTriMari1.1.fasta	423	1	1	1	
+ldNarOssi_ENA|OY986965|OY986965.1_000826.1	ldNarOssi	ok	ldNarOssi_helixer.gff	ldNarOssi1.1.fasta	546	1	1	1	
+lpBroSter1_ENA|OX465599|OX465599.1_003768.1	lpBroSter1	no_helixer_match							
+lpBroSter1_ENA|OX465601|OX465601.1_000886.1	lpBroSter1	no_helixer_match							
+lpBroSter1_ENA|OX465601|OX465601.1_004647.1	lpBroSter1	no_helixer_match							
+lpCarDepa1_SUPER_1_001836.1	lpCarDepa1	ok	lpCarDepa1_helixer.gff	lpCarDepa1.1.fa	570	1	1	1	
+lpCypFusc_ENA|OZ210609|OZ210609.1_000486.1	lpCypFusc	ok	lpCypFusc_helixer.gff	lpCypFusc1.hap1.1.fasta	555	1	1	1	
+lpDigSang_ENA|OZ156432|OZ156432.1_001272.1	lpDigSang	ok	lpDigSang_helixer.gff	lpDigSang1.hap1.1.fasta	513	1	1	1	
+lpDigSang_ENA|OZ156432|OZ156432.1_001273.1	lpDigSang	ok	lpDigSang_helixer.gff	lpDigSang1.hap1.1.fasta	519	1	1	1	
+lpDigSang_ENA|OZ156436|OZ156436.1_001159.1	lpDigSang	ok	lpDigSang_helixer.gff	lpDigSang1.hap1.1.fasta	504	1	1	1	
+lpDigSang_ENA|OZ156436|OZ156436.1_001160.1	lpDigSang	ok	lpDigSang_helixer.gff	lpDigSang1.hap1.1.fasta	249	1	1	1	
+lpEleQuin_ENA|OZ060287|OZ060287.1_000589.1	lpEleQuin	ok	lpEleQuin_helixer.gff	lpEleQuin1.1.fasta	555	1	1	1	
+lpEleQuin_ENA|OZ060309|OZ060309.1_000202.1	lpEleQuin	ok	lpEleQuin_helixer.gff	lpEleQuin1.1.fasta	438	1	1	1	
+lpEriAngu_ENA|OZ259050|OZ259050.1_000184.1	lpEriAngu	ok	lpEriAngu_helixer.gff	lpEriAngu1.1.fasta	576	1	1	1	
+lpHieOdor1_odorata_Chr12_004373.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr12_004375.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr12_005750.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr12_005754.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr8_004004.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr8_004005.1	lpHieOdor1	no_helixer_match							
+lpHieOdor1_odorata_Chr8_004006.1	lpHieOdor1	no_helixer_match							
+lpHorVulg1_vulgare_Chr5_004764.1	lpHorVulg1	no_helixer_match							
+lpHorVulg1_vulgare_Chr7_002188.1	lpHorVulg1	no_helixer_match							
+lpHorVulg1_vulgare_Chr7_004138.1	lpHorVulg1	no_helixer_match							
+lpJunBufo_ENA|OZ263723|OZ263723.1_000578.1	lpJunBufo	ok	lpJunBufo_helixer.gff	lpJunBufo1.hap1.1.fasta	528	1	1	1	
+lpJunBufo_ENA|OZ263725|OZ263725.1_000072.1	lpJunBufo	ok	lpJunBufo_helixer.gff	lpJunBufo1.hap1.1.fasta	585	1	1	1	
+lpJunBufo_ENA|OZ263730|OZ263730.1_000539.1	lpJunBufo	ok	lpJunBufo_helixer.gff	lpJunBufo1.hap1.1.fasta	528	1	1	1	
+lpJunSqua1_rescue18	lpJunSqua1	no_helixer_match							
+lpLeeOryz_ENA|OZ228960|OZ228960.1_003231.1	lpLeeOryz	ok	lpLeeOryz_helixer.gff	lpLeeOryz1.hap1.1.fasta	204	1	1	1	
+lpLeeOryz_ENA|OZ228964|OZ228964.1_000377.1	lpLeeOryz	ok	lpLeeOryz_helixer.gff	lpLeeOryz1.hap1.1.fasta	570	1	1	1	
+lpLeeOryz_ENA|OZ228968|OZ228968.1_000360.1	lpLeeOryz	ok	lpLeeOryz_helixer.gff	lpLeeOryz1.hap1.1.fasta	600	1	1	1	
+lpLuzPall_ENA|OZ187630|OZ187630.1_000126.1	lpLuzPall	ok	lpLuzPall_helixer.gff	lpLuzPall1.1.fasta	366	1	1	1	
+lpLuzPall_ENA|OZ187630|OZ187630.1_000127.1	lpLuzPall	ok	lpLuzPall_helixer.gff	lpLuzPall1.1.fasta	306	1	1	1	
+lpLuzPall_ENA|OZ187630|OZ187630.1_004629.1	lpLuzPall	ok	lpLuzPall_helixer.gff	lpLuzPall1.1.fasta	375	1	1	1	
+lpLuzPall_ENA|OZ187630|OZ187630.1_004630.1	lpLuzPall	ok	lpLuzPall_helixer.gff	lpLuzPall1.1.fasta	1140	1	1	1	
+lpLuzPall_ENA|OZ187632|OZ187632.1_002533.1	lpLuzPall	ok	lpLuzPall_helixer.gff	lpLuzPall1.1.fasta	495	1	1	1	
+lpLuzSylv1_SUPER_5_000676.1	lpLuzSylv1	ok	lpLuzSylv1_helixer.gff	lpLuzSylv1.1.fa	723	1	1	1	
+lpPhlPrat_ENA|OZ273854|OZ273854.1_005820.1	lpPhlPrat	ok	lpPhlPrat_helixer.gff	lpPhlPrat1.hap1.1.fasta	615	1	1	1	
+lpPhlPrat_ENA|OZ273858|OZ273858.1_001346.1	lpPhlPrat	ok	lpPhlPrat_helixer.gff	lpPhlPrat1.hap1.1.fasta	510	1	1	1	
+lpPhlPrat_ENA|OZ273858|OZ273858.1_001347.1	lpPhlPrat	ok	lpPhlPrat_helixer.gff	lpPhlPrat1.hap1.1.fasta	516	1	1	1	
+lpPhlPrat_ENA|OZ273859|OZ273859.1_006049.1	lpPhlPrat	ok	lpPhlPrat_helixer.gff	lpPhlPrat1.hap1.1.fasta	663	1	1	1	
+lpPoaChai_ENA|OZ173744|OZ173744.1_001275.1	lpPoaChai	ok	lpPoaChai_helixer.gff	lpPoaChai1.hap1.1.fasta	495	1	1	1	
+lpPoaChai_ENA|OZ173744|OZ173744.1_001276.1	lpPoaChai	ok	lpPoaChai_helixer.gff	lpPoaChai1.hap1.1.fasta	579	1	1	1	
+lpPoaChai_ENA|OZ173747|OZ173747.1_000063.1	lpPoaChai	ok	lpPoaChai_helixer.gff	lpPoaChai1.hap1.1.fasta	483	1	1	1	
+lpPoaChai_ENA|OZ173747|OZ173747.1_000064.1	lpPoaChai	ok	lpPoaChai_helixer.gff	lpPoaChai1.hap1.1.fasta	330	1	1	1	
+lpPolViri_ENA|OZ174307|OZ174307.1_001979.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	492	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174309|OZ174309.1_001946.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	492	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174310|OZ174310.1_001356.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	453	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174310|OZ174310.1_003604.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	366	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174315|OZ174315.1_001201.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	354	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174317|OZ174317.1_005502.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	456	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174317|OZ174317.1_005503.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	450	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174317|OZ174317.1_005504.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	495	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174317|OZ174317.1_005505.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	594	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174320|OZ174320.1_004614.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	456	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174320|OZ174320.1_004616.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	591	1	1	1	Error: no genomic sequence available (check -g option!).
+lpPolViri_ENA|OZ174320|OZ174320.1_004617.1	lpPolViri	ok	lpPolViri_helixer.gff	lpPolViri1.hap1.1.fasta	546	1	1	1	Error: no genomic sequence available (check -g option!).
+lpSchLacu1_SUPER_10_000449.1	lpSchLacu1	ok	lpSchLacu1_helixer.gff	lpSchLacu1.fa	705	1	1	1	
+lpSchTabe_ENA|OZ255977|OZ255977.1_001315.1	lpSchTabe	ok	lpSchTabe_helixer.gff	lpSchTabe1.hap1.1.fasta	564	1	1	1	
+lpSchTabe_ENA|OZ255982|OZ255982.1_001530.1	lpSchTabe	ok	lpSchTabe_helixer.gff	lpSchTabe1.hap1.1.fasta	534	1	1	1	
+lpSchTriq_ENA|OZ060265|OZ060265.1_000418.1	lpSchTriq	ok	lpSchTriq_helixer.gff	lpSchTriq1.1.fasta	756	1	1	1	
+lpSchTriq_ENA|OZ060270|OZ060270.1_001509.1	lpSchTriq	ok	lpSchTriq_helixer.gff	lpSchTriq1.1.fasta	540	1	1	1	
+lpSciSylv_ENA|OZ223724|OZ223724.1_000621.1	lpSciSylv	ok	lpSciSylv_helixer.gff	lpSciSylv1.hap1.1.fasta	621	1	1	1	
+lpSpaEmer_ENA|OZ243049|OZ243049.1_000484.1	lpSpaEmer	ok	lpSpaEmer_helixer.gff	lpSpaEmer1.hap1.1.fasta	504	1	1	1	
+lpSpaEmer_ENA|OZ243057|OZ243057.1_000171.1	lpSpaEmer	ok	lpSpaEmer_helixer.gff	lpSpaEmer1.hap1.1.fasta	483	1	1	1	
+lpTriCesp_ENA|OZ238316|OZ238316.1_000144.1	lpTriCesp	ok	lpTriCesp_helixer.gff	lpTriCesp1.1.fasta	576	1	1	1	
+lsIriFoet1_GCA_964204905_chr_Chr5_001067.1	lsIriFoet1	no_helixer_match							
+mCanLor1_chr_17_000422.1	mCanLor1	ok	mCanLor1_helixer.gff	mCanLor1.2.fa	129	1	1	1	
+mDicBic1_chunk_2_chr_12_000342.1	mDicBic1	ok	mDicBic1_combined_29072024_helixer.gff	mDicBic1.1.fa	330	1	1	1	
+nxTriColu_ENA|OZ022258|OZ022258.1_000488.1	nxTriColu	ok	nxTriColu_helixer.gff	nxTriColu2.1.fasta	1701	1	1	1	Error: no genomic sequence available (check -g option!).
+pEimTen1_rescue3	pEimTen1	no_helixer_match							
+pxEimPrae1_rescue12	pxEimPrae1	no_helixer_match							
+pxEimPrae1_rescue8	pxEimPrae1	no_helixer_match							
+qeAllFusc_ENA|OX359245|OX359245.1_008527.1	qeAllFusc	ok	qeAllFusc_helixer.gff	qeAllFusc8.1.fasta	804	1	1	1	Error: no genomic sequence available (check -g option!).
+qeAllFusc_ENA|OX359247|OX359247.1_001298.1	qeAllFusc	ok	qeAllFusc_helixer.gff	qeAllFusc8.1.fasta	810	1	1	1	Error: no genomic sequence available (check -g option!).
+qeDicMinu_ENA|OX461808|OX461808.1_020535.1	qeDicMinu	ok	qeDicMinu_helixer.gff	qeDicMinu4.1.fasta	492	1	1	1	Error: no genomic sequence available (check -g option!).
+qeLepCurv_ENA|OZ194353|OZ194353.1_000468.1	qeLepCurv	no_helixer_match							
+qeLepCurv_ENA|OZ194356|OZ194356.1_000945.1	qeLepCurv	no_helixer_match							
+qeOrcFlav_ENA|OZ035953|OZ035953.1_002172.1	qeOrcFlav	ok	qeOrcFlav_helixer.gff	qeOrcFlav1.1.fasta	426	1	1	1	Error: no genomic sequence available (check -g option!).
+qeOrcFlav_ENA|OZ035954|OZ035954.1_003646.1	qeOrcFlav	ok	qeOrcFlav_helixer.gff	qeOrcFlav1.1.fasta	663	1	1	1	Error: no genomic sequence available (check -g option!).
+qeOrcFlav_ENA|OZ035954|OZ035954.1_006488.1	qeOrcFlav	ok	qeOrcFlav_helixer.gff	qeOrcFlav1.1.fasta	438	1	1	1	Error: no genomic sequence available (check -g option!).
+qeOrcFlav_ENA|OZ035954|OZ035954.1_006493.1	qeOrcFlav	ok	qeOrcFlav_helixer.gff	qeOrcFlav1.1.fasta	441	1	1	1	Error: no genomic sequence available (check -g option!).
+qeOrcFlav_ENA|OZ035957|OZ035957.1_000903.1	qeOrcFlav	ok	qeOrcFlav_helixer.gff	qeOrcFlav1.1.fasta	432	1	1	1	Error: no genomic sequence available (check -g option!).
+rosCan_S27_v1_rescue5	rosCan	no_helixer_match							
+rosCan_S27_v1_rescue6	rosCan	no_helixer_match							
+rosCan_subseq1_Rca1_R3_004165.1	rosCan	no_helixer_match							
+rosCan_subseq1_Rca1_R4_003919.1	rosCan	no_helixer_match							
+rosCan_subseq1_Rca1_S1_h1_004331.1	rosCan	no_helixer_match							
+rosCan_subseq1_Rca1_S1_h2_004335.1	rosCan	no_helixer_match							
+rosCan_subseq1_Rca1_S2_004089.1	rosCan	no_helixer_match							
+tzBugStol2_rescue20	tzBugStol2	no_helixer_match							
+tzCryPall5_rescue11	tzCryPall5	no_helixer_match							
+tzCryPall5_rescue12	tzCryPall5	no_helixer_match							
+tzMemMemb1_chr_1_002492.1	tzMemMemb1	ok	tzMemMemb1_helixer.gff	tzMemMemb1.1.fa	495	1	1	1	
+ucDunPrim2_chr_9_000632.1	ucDunPrim2	ok	ucDunPrim2_helixer.gff	ucDunPrim2.1.fa	432	1	1	1	
+ucMarCocc_ENA|OY978102|OY978102.1_000133.1	ucMarCocc	ok	ucMarCocc_helixer.gff	ucMarCocc1.1.fasta	327	1	1	1	
+ucPycProv1_rescue10	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue12	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue14	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue17	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue18	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue19	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue20	ucPycProv1	no_helixer_match							
+ucPycProv1_rescue7	ucPycProv1	no_helixer_match							
+wcLumRube1_rescue16	wcLumRube1	no_helixer_match							
+wpSthLimi1_chr_4_002033.1	wpSthLimi1	ok	wpSthLimi1_helixer.gff	wpSthLimi1.1.fa	648	1	1	1	
+xgPatPell1_rescue14	xgPatPell1	no_helixer_match							
+xgPatPell1_rescue15	xgPatPell1	no_helixer_match							
